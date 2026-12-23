@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="/pixel.png" alt="Pranay Kotawar" width="50%" style="border-radius: 50%;">
+  <img src="/img.jpg" alt="Pranay Kotawar" width="50%" style="border-radius: 50%;">
 </div>
 
 # 💫 About Me:
