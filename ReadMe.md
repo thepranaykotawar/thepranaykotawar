@@ -1,6 +1,5 @@
 <div align="center">
   <img src="/pranay.jpeg" alt="Pranay Kotawar" width="50%" style="border-radius: 50%;">
-</div>
 
 # I'm Pranay Kotawar 😎
 💻 Computer Science & Engineering Student | Aspiring Java Backend Developer passionate about building applications, solving problems, and exploring new technologies.
@@ -15,3 +14,5 @@
 ![](https://github-readme-stats.shion.dev/api?username=thepranaykotawar&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=thepranaykotawar&theme=blue-green&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=thepranaykotawar&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+
+</div>
