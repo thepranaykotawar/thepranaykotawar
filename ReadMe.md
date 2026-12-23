@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="/pixel.png" alt="Pranay Kotawar" width="50%" style="border-radius: 50%;">
+</div>
+
 # 💫 About Me:
 👋 Hi, I'm Pranay Kotawar. <br><br>💻 Computer Science & Engineering Student | Aspiring Java Backend Developer<br><br>passionate about building applications, solving problems, and exploring new technologies.
 
